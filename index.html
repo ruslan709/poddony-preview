@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ru" translate="no"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Отключаем авто-перевод браузера: он подменяет текстовые узлы и ломает динамический рендер (removeChild). Сайт русскоязычный — перевод не нужен. -->
+<meta name="google" content="notranslate">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Душевые поддоны ДАПЮ: под плитку, мягкие и под камень</title>
+<meta name="description" content="Душевые поддоны от производителя ДАПЮ: ИЗИ под плитку, мягкие СОФТ ТРЭЙ и СТОУН под искусственный камень. Размеры, цены, монтаж.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles-main.css?v=18">
+<!-- React грузится локально из /vendor; dc-runtime использует его и не идёт в CDN -->
+<!-- Пути от корня (/) — чтобы стили и скрипты грузились при любом виде адреса -->
+<!-- ?v=N — версия против кеша reg.ru (45 дней). Меняешь css/dc-runtime.js — увеличь номер. -->
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="dc-runtime.js?v=2"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+
+</helmet>
+
+
+<div style="overflow-x:hidden;">
+
+<!-- ===== HEADER ===== -->
+<header style="position:sticky;top:0;z-index:50;background:rgba(246,244,241,0.88);backdrop-filter:blur(12px);border-bottom:1px solid #e6e2dc;">
+  <div class="hdr-inner" style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
+    <a href="#top" style="display:flex;align-items:center;gap:13px;text-decoration:none;color:#26282c;">
+      <img src="assets/img/dapyu-logo.png" alt="ДАПЮ — производство душевых поддонов" style="height:38px;width:auto;display:block;">
+      <span style="display:flex;flex-direction:column;line-height:1.05;border-left:1px solid #ddd6cc;padding-left:13px;">
+        <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:14px;letter-spacing:-0.01em;">Душевые поддоны</span>
+        <span style="font-size:11px;color:#8a8782;letter-spacing:0.04em;">Производство · Балабаново</span>
+      </span>
+    </a>
+    <nav class="hdr-nav" style="display:flex;align-items:center;gap:26px;">
+      <a href="#izi" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">ИЗИ</a>
+      <a href="#soft" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">СОФТ ТРЭЙ</a>
+      <a href="#stone" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">СТОУН</a>
+      <a href="#contacts" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">Контакты</a>
+      <a href="tel:+79200959099" class="hdr-phone" style="display:flex;flex-direction:column;line-height:1.1;text-decoration:none;color:#26282c;text-align:right;">
+        <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:16px;">8 (920) 095-90-99</span>
+        <span style="font-size:11px;color:#8a8782;">Звонок бесплатный</span>
+      </a>
+      <a href="#order" style="background:#b8895a;color:#fff;padding:11px 20px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;" style-hover="background:#a3784c;">Оставить заявку</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="top" class="m-top">
+  <picture><source media="(max-width:760px)" srcset="assets/img/hero/bg-m.jpg"><img class="m-top-bg" src="assets/img/hero/bg.jpg" alt=""></picture>
+  <div class="m-top-text">
+    <h1 class="m-top-h1">ДАПЮ</h1>
+    <p class="m-top-p">Производим и продаем душевые поддоны.</p>
+    <a class="m-call" href="tel:+79200959099" aria-label="Позвонить: 8 920 095-90-99"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><b><i>8</i><i>920</i><i>095</i><i>90</i><i>99</i></b></a>
+  </div>
+  <!-- Анимация: плитка разлетается и собирается (чистый CSS, styles-main.css → .fly) -->
+  <div class="m-stage" role="img" aria-label="Плитка на душевом поддоне ИЗИ разлетается и собирается обратно"><img class="m-stage-base" fetchpriority="high" src="assets/img/hero/tray.webp" width="1920" height="1350" alt=""><span class="fly" style="left:58.203%;top:18.444%;width:25.938%;transform-origin:51.2% 46.5%;--x:-15cqw;--y:-13cqw;--r:-32deg;--rx:42deg;--ry:-26deg;--d:0.1s"><img class="fly-a" decoding="async" src="assets/img/hero/t1a.webp" alt=""><img class="fly-b" decoding="async" src="assets/img/hero/t1b.webp" alt=""><img class="fly-c" decoding="async" src="assets/img/hero/t1c.webp" alt=""></span><span class="fly" style="left:73.047%;top:25.333%;width:23.750%;transform-origin:51.0% 46.9%;--x:9cqw;--y:-13cqw;--r:26deg;--rx:34deg;--ry:30deg;--d:0s"><img class="fly-a" decoding="async" src="assets/img/hero/t2a.webp" alt=""><img class="fly-b" decoding="async" src="assets/img/hero/t2b.webp" alt=""><img class="fly-c" decoding="async" src="assets/img/hero/t2c.webp" alt=""></span><span class="fly" style="left:45.547%;top:31.000%;width:27.656%;transform-origin:50.3% 46.4%;--x:-33cqw;--y:-13cqw;--r:-46deg;--rx:-34deg;--ry:30deg;--d:0.24s"><img class="fly-a" decoding="async" src="assets/img/hero/t3a.webp" alt=""><img class="fly-b" decoding="async" src="assets/img/hero/t3b.webp" alt=""><img class="fly-c" decoding="async" src="assets/img/hero/t3c.webp" alt=""></span><span class="fly" style="left:60.703%;top:39.556%;width:26.094%;transform-origin:50.4% 46.5%;--x:10cqw;--y:3cqw;--r:38deg;--rx:-30deg;--ry:-34deg;--d:0.14s"><img class="fly-a" decoding="async" src="assets/img/hero/t4a.webp" alt=""><img class="fly-b" decoding="async" src="assets/img/hero/t4b.webp" alt=""><img class="fly-c" decoding="async" src="assets/img/hero/t4c.webp" alt=""></span><span class="fly" style="left:33.828%;top:45.000%;width:27.031%;transform-origin:47.9% 48.2%;--x:-27cqw;--y:13cqw;--r:34deg;--rx:38deg;--ry:32deg;--d:0.38s"><img class="fly-a" decoding="async" src="assets/img/hero/t5a.webp" alt=""><img class="fly-b" decoding="async" src="assets/img/hero/t5b.webp" alt=""><img class="fly-c" decoding="async" src="assets/img/hero/t5c.webp" alt=""></span><span class="fly" style="left:46.641%;top:55.556%;width:28.281%;transform-origin:50.2% 46.9%;--x:12cqw;--y:9cqw;--r:-34deg;--rx:-40deg;--ry:26deg;--d:0.28s"><img class="fly-a" decoding="async" src="assets/img/hero/t6a.webp" alt=""><img class="fly-b" decoding="async" src="assets/img/hero/t6b.webp" alt=""><img class="fly-c" decoding="async" src="assets/img/hero/t6c.webp" alt=""></span></div>
+</section>
+<section id="models" class="m-wide"><div class="m-models">
+<a class="m-model" href="#izi"><div class="m-model-pic "><img loading="lazy" decoding="async" src="assets/img/poddon-plitka-seryi-mramor.jpg" alt="Душевые поддоны под отделку (под плитку)"></div><div class="m-model-body"><h2 class="m-model-name">ИЗИ</h2><p>Душевые поддоны под отделку (под плитку)</p><span class="m-price">от 8500 ₽</span></div></a>
+<a class="m-model" href="#soft"><div class="m-model-pic "><img loading="lazy" decoding="async" src="assets/img/beach-hero.jpg" alt="Мягкие душевые поддоны"></div><div class="m-model-body"><h2 class="m-model-name">СОФТ ТРЭЙ</h2><p>Мягкие душевые поддоны</p><span class="m-price">от 24000 ₽</span></div></a>
+<a class="m-model" href="#stone"><div class="m-model-pic m-model-pic--white"><img loading="lazy" decoding="async" src="assets/img/stone-card.jpg" alt="Душевые поддоны под искусственный камень"></div><div class="m-model-body"><h2 class="m-model-name">СТОУН</h2><p>Душевые поддоны под искусственный камень</p><span class="m-price">от 11500 ₽</span></div></a>
+</div></section>
+
+<!-- ===== ИЗИ ===== -->
+<section id="izi" class="m-white m-sec"><div class="m-wrap">
+  <p class="m-kicker">Душевые поддоны под отделку (под плитку).</p><p class="m-kicker">Модель «ИЗИ»</p>
+  <h2 class="m-h2">Забудьте про <span class="pl pl-strike">заливку</span> душевого поддона.</h2>
+  <div class="m-gap"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/izi-polovina.jpg" alt="Поддон ИЗИ: половина отделана керамогранитом, половина без отделки"></figure></div>
+  <div class="m-lead m-gap"><p class="m-text">Это долгий и совсем не чистый процесс.</p><p class="m-text">Мы производим готовые душевые поддоны под отделку плиткой или керамогранитом – это плиты из пенополиуретана с <span class="pl pl-slope">разноуклонкой</span> со всех сторон к точечному трапу.</p></div>
+  <div class="m-bento m-bento--3"><div class="bt bt-photo"><img loading="lazy" decoding="async" src="assets/img/tex-glue.jpg" alt=""><p>Поверхность поддона имеет отличную адгезию ко всем видам клея.</p></div><div class="bt bt-water"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s7 7.2 7 12a7 7 0 0 1-14 0c0-4.800 7-12 7-12z"/></svg><p>Абсолютно влагостойкий материал.</p></div><div class="bt bt-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p>Гарантия <span>5 лет.</span></p></div></div>
+  <div class="m-gap m-colors m-colors--eq"><figure class="m-big m-big--fit"><img loading="lazy" decoding="async" src="assets/img/dapyu-poddon-foto.jpg" alt="Поддон ИЗИ до отделки"></figure><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/izi-primer-otdelki.jpg" alt="Пример душевой с одинаковой плиткой на полу и стенах"><figcaption> <small>пример отделки</small></figcaption></figure></div>
+</div></section>
+<section id="how" class="m-sand m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Установка проста:</h2>
+  <div class="m-install"><ol class="m-pipe"><li><span class="m-joint">1</span><p>Покупаете наш поддон под отделку,</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l9-6 11 5-9 7z"/><path d="M2 12v2l11 6 9-7v-2"/><path d="M2 12l9-1.5M11 6v4.5M22 11l-9.5 0M13 18l-1-7"/></svg></li><li><span class="m-joint">2</span><p>Делаете стяжку с прокладкой коммуникаций к сливной трубе (либо делаете подиум из кирпичей либо блоков под поддоном),</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/><path d="M6 9.5h.01M11 9.5h.01M17 9.5h.01M8 14.5h.01M14 14.5h.01M19 14.5h.01" stroke-width="2"/></svg></li><li><span class="m-joint">3</span><p>Приклеиваете к поддону сифон,</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M8 3v5h8V3"/><path d="M10 8v7a4 4 0 0 0 8 0v-1h3"/><path d="M14 8v7"/></svg></li><li><span class="m-joint">4</span><p>Соединяете сифон со сливной трубой,</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v7a5 5 0 0 0 5 5h10"/><path d="M9 5v5a1 1 0 0 0 1 1h8"/><path d="M1.5 5h9M18 9v10M21 9v10M18 9h3M18 19h3"/></svg></li><li><span class="m-joint">5</span><p>Обклеиваете поддон плиткой, как у вас на полу или стенах</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3z"/><path d="M15 14.5l6.5 2-2 6.5-6.5-2z"/></svg></li><li><span class="m-joint">6</span><p>Наслаждаетесь водными процедурами.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7a4 4 0 0 1 8 0"/><path d="M8 10a4 4 0 0 1 8 0z"/><path d="M9 13v1M12 13v1M15 13v1M8 17v1M12 17v1M16 17v1M10 21v.01M14 21v.01"/></svg></li></ol>
+  <div class="m-schemes"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/izi-styazhka.svg" alt="Схема: поддон с плиткой на стяжке"></figure><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/izi-podium.svg" alt="Схема: поддон с плиткой на подиуме"></figure></div></div>
+</div></section>
+<section id="prices" class="m-white m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Производим поддоны под отделку в следующих размерах</h2>
+  <div class="m-picker m-picker--1"><div class="pk-list"><div class="pk-col"><sc-for list="{{ trayRows }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div></div>
+    <div class="pk-panel"><div class="pk-stage" aria-hidden="true"><div class="pk-tray" style="width:{{ iziW }};height:{{ iziH }};background-color:#4b4e53;"><i></i><i></i><i></i><i></i><u></u></div></div>
+      <div class="pk-sum"><span>{{ iziDim }}</span><b>{{ iziPrice }}</b></div>
+      <a class="pk-buy" href="#order" onclick="{{ iziBuy }}"><span>Заказать поддон</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div>
+  <div class="m-cut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l12-1v8l-2-1.4-2 1.6-2-1.6-2 1.6-2-1.6-2 1z"/><path d="M14 6.5h5a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-5z"/><rect x="17" y="10" width="2.4" height="4" rx="1"/></svg><p>При необходимости Вы можете самостоятельно подрезать душевой поддон до нужного Вам размера, лобзиком либо болгаркой. <b>Разноуклонка сохранится.</b></p></div>
+</div></section>
+
+<!-- ===== СОФТ ТРЭЙ ===== -->
+<section id="soft" class="m-dark m-sec"><div class="m-wrap">
+  <p class="m-kicker">Мы производим мягкие душевые поддоны (модель СОФТ ТРЭЙ).</p>
+  <h2 class="m-h2">Получайте максимум удовольствия от водных процедур с мягкими душевыми поддонами СОФТ ТРЭЙ от ДАПЮ.</h2>
+  <div class="m-gap"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/beach-hero.jpg" alt="Мягкий поддон СОФТ ТРЭЙ, ноги на песке"></figure></div>
+  <div class="m-lead m-gap"><p class="m-text">Стоя на таком душевом поддоне Вы будете ощущать себя так, словно Вы ходите по ласковому и теплому морскому песку – ноги будут <span class="pl pl-sink">утопать</span> в их поверхности, а теплая вода будет омывать Ваши ноги.</p><p class="m-text">После того, как Вы закончите прием душа и покинете поддон – его поверхность примет <span class="pl pl-squash">исходную форму</span> – вся вода со всех сторон уйдет в сливной лючок и точечный трап.</p><p class="m-text">Материал из которого изготовлена эта продукция – это эластичный пенополиуретан, покрытый мастикой, которая напоминает гибкий каучук.</p></div>
+  <div class="m-bento m-bento--3"><div class="bt bt-photo"><img loading="lazy" decoding="async" src="assets/img/tex-sand.jpg" alt=""><p>Материал очень мягкий, но чрезвычайно прочный.</p></div><div class="bt bt-water"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s7 7.2 7 12a7 7 0 0 1-14 0c0-4.800 7-12 7-12z"/></svg><p>Устойчив к механическим воздействиям, бытовой химии.</p></div><div class="bt bt-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p>Гарантия на этот вид продукции <span>7 лет.</span></p></div></div>
+</div></section>
+<section class="m-sand m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Монтаж душевых поддонов СОФТ ТРЭЙ осуществляется на ровную, гидроизолированную поверхность.</h2>
+  <div class="m-way2"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/soft-styazhka.svg" alt="Схема: мягкий поддон на стяжке"></figure><div class="m-say"><p>Вы можете залить под поддоном стяжку и подвести в ней коммуникации (сливную трубу) для подключения ее к сифону поддона.</p><p>Сифон следует тщательно приклеить к поддону на силиконовый герметик.</p></div></div>
+  <div class="m-way2 m-way2--rev"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/soft-penopleks.svg" alt="Схема: поддон на подиуме из пеноплекса"></figure><div class="m-say"><p>Если у Вас уже нет возможности или желания проводить работы по заливке бетона, но Вам очень хочется установить себе такой поддон – просто постройте под него подиум из пеноплекса и прорежьте в нем отверстие под сифон и сливную трубу.</p></div></div>
+  <ul class="m-chain"><li>Проложите трубу.</li><li>Полости заполните монтажной пеной.</li><li>Пеноплекс обработайте гидроизоляционной мастикой.</li><li>Подключите сифон к сливной трубе.</li><li>Приклейте сифон к поддону и уложите на подиум.</li></ul>
+  <div class="m-finale"><p>Наслаждайтесь водными процедурами.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7a4 4 0 0 1 8 0"/><path d="M8 10a4 4 0 0 1 8 0z"/><path d="M9 13v1M12 13v1M15 13v1M8 17v1M12 17v1M16 17v1M10 21v.01M14 21v.01"/></svg></div>
+  <h3 class="m-h2 m-sub">В комплект поставки входит:</h3><div class="m-kit2"><div><img loading="lazy" decoding="async" src="assets/img/st-myagkijpolbelyj-soft-tray-14.jpg" alt=""><b>Душевой поддон</b></div><div><img loading="lazy" decoding="async" src="assets/img/st-cherniy-tochechniy-pol.jpg" alt=""><b>Декоративная решетка слива</b></div></div>
+</div></section>
+<section id="soft-prices" class="m-white m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Душевые поддоны СОФТ ТРЭЙ выпускаются в 3х базовых цветах:</h2>
+  <div class="m-colors"><figure class="m-big m-big--full"><img loading="lazy" decoding="async" src="assets/img/st-myagkijpolbelyj-soft-tray-12.jpg" alt="Белый СОФТ ТРЭЙ в интерьере"><figcaption>Белый</figcaption></figure><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/st-dushevaya-softtray-05.jpg" alt="Серый СОФТ ТРЭЙ в интерьере"><figcaption>Серый</figcaption></figure><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/st-myagkiy-pol-dlya-dusha-1.jpeg" alt="Черный СОФТ ТРЭЙ"><figcaption>Черный</figcaption></figure></div>
+  <div class="m-picker m-picker--2"><div class="pk-list"><div class="pk-col"><sc-for list="{{ soft900 }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div><div class="pk-col"><sc-for list="{{ soft800 }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div></div>
+    <div class="pk-panel"><div class="pk-stage" aria-hidden="true"><div class="pk-tray" style="width:{{ softW }};height:{{ softH }};background-color:{{ trayHex }};"><i></i><i></i><i></i><i></i><u></u></div></div><div class="pk-colors"><sc-for list="{{ swatches }}" as="c" hint-placeholder-count="3"><button type="button" class="{{ c.cls }}" aria-label="{{ c.label }}" title="{{ c.label }}" onclick="{{ c.onPick }}" style="background:{{ c.hex }};"></button></sc-for></div>
+      <div class="pk-sum"><span>{{ softDim }}</span><b>{{ softPrice }}</b></div>
+      <a class="pk-buy" href="#order" onclick="{{ softBuy }}"><span>Купить</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div>
+</div></section>
+
+<!-- ===== СТОУН ===== -->
+<section id="stone" class="m-sand m-sec"><div class="m-wrap">
+  <p class="m-kicker">Мы производим душевые поддоны под искусственный камень (модель СТОУН).</p>
+  <h2 class="m-h2">Вам хочется купить готовый душевой поддон, который будет смотреться дорого и благородно и будет служить Вам долгие годы?</h2>
+  <div class="m-split m-gap"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/stone-card.jpg" alt="Черный поддон СТОУН с декоративной решеткой"></figure>
+    <div><h3 class="m-h3">Приобретайте душевой поддон СТОУН от ДАПЮ!</h3><p class="m-text">Эти поддоны напоминают поддоны из натурального камня.</p><p class="m-text">Их поверхность шероховатая, антискользящая, матовая.</p><p class="m-text">Они приятны на ощупь. На них всегда тепло стоять Вашим ногам, даже, пока Вы ждете, когда вода в душе прогреется.</p><p class="m-text">Сделаны эти шедевры из очень прочного полиуретана. Такого же прочного, как дуб или искусственный камень, но несмотря на высокую прочность поддоны этой серии - имеют небольшой вес.</p></div>
+  </div>
+  <div class="m-bento m-bento--4"><div class="bt bt-photo"><img loading="lazy" decoding="async" src="assets/img/tex-stone.jpg" alt=""><p>Поверхность поддонов СТОУН покрыта матовой полиуретановой мастикой, которая напоминает гибкий и прочный каучук. Каучуковая ламинация обеспечивает комфорт и антискользящий эффект.</p></div><div class="bt bt-water"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s7 7.2 7 12a7 7 0 0 1-14 0c0-4.800 7-12 7-12z"/></svg><p>Эти поддоны устойчивы к механическим повреждениям, а также к воздействию бытовой химии.</p></div><div class="bt bt-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5c1.5 5 5 5.5 8 8.5 2.5 2.5 5 3 8.5 3.5 1 .2 1.5.8 1.5 2h-9c-3 0-4.5-2.5-6-5L5 19H3.5z"/></svg><p>По ним спокойно можно ходить, даже на каблуках и мыть их – абразивными чистящими средствами.</p></div><div class="bt bt-big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p>Гарантия завода производителя на поддоны серии СТОУН – <span>7 лет.</span></p></div></div>
+</div></section>
+<section class="m-white m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Установка и монтаж поддонов СТОУН осуществляется следующим образом:</h2>
+  <ol class="m-cards"><li class="sc-first"><div><span>1</span><p>Делаете стяжку под поддоном с прокладкой коммуникаций к сливной трубе (либо делаете подиум из кирпичей либо блоков под поддоном),</p></div><img loading="lazy" decoding="async" src="assets/img/stone-styazhka.svg" alt="Схема: поддон на стяжке"><img loading="lazy" decoding="async" src="assets/img/stone-podium.svg" alt="Схема: поддон на подиуме"></li><li class="sc-mid"><span>2</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M8 3v5h8V3"/><path d="M10 8v7a4 4 0 0 0 8 0v-1h3"/><path d="M14 8v7"/></svg><p>Приклеиваете к поддону сифон,</p></li><li class="sc-mid"><span>3</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v7a5 5 0 0 0 5 5h10"/><path d="M9 5v5a1 1 0 0 0 1 1h8"/><path d="M1.5 5h9M18 9v10M21 9v10M18 9h3M18 19h3"/></svg><p>Соединяете сифон со сливной трубой,</p></li><li class="sc-mid"><span>4</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="8" width="20" height="8" rx="1.5"/><rect x="8.5" y="10" width="7" height="4" rx="2"/><path d="M12 10v4"/></svg><p>Укладываете поддон по уровню,</p></li><li class="sc-last"><span>5</span><p>Наслаждаетесь водными процедурами.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7a4 4 0 0 1 8 0"/><path d="M8 10a4 4 0 0 1 8 0z"/><path d="M9 13v1M12 13v1M15 13v1M8 17v1M12 17v1M16 17v1M10 21v.01M14 21v.01"/></svg></li></ol>
+  <h3 class="m-h2 m-sub">В комплект поставки входит:</h3><div class="m-kit2"><div><img loading="lazy" decoding="async" src="assets/img/stone-card.jpg" alt=""><b>Душевой поддон</b></div><div><img loading="lazy" decoding="async" src="assets/img/kit-grille-stone.jpg" alt=""><b>Декоративная решетка слива</b></div></div>
+</div></section>
+<section id="stone-prices" class="m-sand m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Душевые поддоны СТОУН выпускаются в 3х базовых цветах:</h2></div>
+  <div class="m-wide m-colors m-colors--3"><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/stone-white.jpg" alt="Белый поддон СТОУН в интерьере"><figcaption>Белый <small>визуализация</small></figcaption></figure><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/stone-grey.jpg" alt="Серый поддон СТОУН в интерьере"><figcaption>Серый <small>визуализация</small></figcaption></figure><figure class="m-big "><img loading="lazy" decoding="async" src="assets/img/stone-black.jpg" alt="Черный поддон СТОУН в интерьере"><figcaption>Черный <small>визуализация</small></figcaption></figure></div>
+  <div class="m-wrap"><div class="m-picker m-picker--2"><div class="pk-list"><div class="pk-col"><sc-for list="{{ stone900 }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div><div class="pk-col"><sc-for list="{{ stone800 }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div></div>
+    <div class="pk-panel"><div class="pk-stage" aria-hidden="true"><div class="pk-tray" style="width:{{ stoneW }};height:{{ stoneH }};background-color:{{ trayHex }};"><i></i><i></i><i></i><i></i><u></u></div></div><div class="pk-colors"><sc-for list="{{ swatches }}" as="c" hint-placeholder-count="3"><button type="button" class="{{ c.cls }}" aria-label="{{ c.label }}" title="{{ c.label }}" onclick="{{ c.onPick }}" style="background:{{ c.hex }};"></button></sc-for></div>
+      <div class="pk-sum"><span>{{ stoneDim }}</span><b>{{ stonePrice }}</b></div>
+      <a class="pk-buy" href="#order" onclick="{{ stoneBuy }}"><span>Купить поддон</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div></div>
+</section>
+
+<!-- ===== КОНТАКТЫ ===== -->
+<section id="contacts" class="m-white m-sec"><div class="m-wrap"><div class="m-pair">
+  <div class="m-table">
+    <p class="m-addr"><b>Производство ДАПЮ находится по адресу:</b><br>Калужская область, город Балабаново Киевское шоссе д.1</p>
+    <p class="m-addr"><b>Адрес склада в Москве:</b> ул. Княжеская вл.2</p>
+    <p class="m-addr"><a class="m-tel" href="tel:+79200959099">8920 095 90 99</a></p>
+    <p class="m-note"><b>Вся продукция сертифицирована</b></p></div>
+  <div class="m-table m-dark"><h2 class="m-h3">Приглашаем к сотрудничеству магазины, дизайнеров, застройщиков</h2><div class="m-btns"><a class="m-btn" href="tel:+79200959099">8920 095 90 99</a></div></div>
+</div></div></section>
+<div style="height:80px;"></div>
+
+<!-- ===== ORDER FORM ===== -->
+<section id="order" style="max-width:1200px;margin:0 auto 80px;padding:0 24px;">
+  <div class="order-grid" style="background:#26282c;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;">
+    <div class="order-info" style="padding:56px 48px;color:#f3f1ed;">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:40px;line-height:1.04;letter-spacing:-0.02em;margin-bottom:18px;">Оставьте заявку — перезвоним и подберём размер</h2>
+      <p style="font-size:16px;line-height:1.6;color:#b7b4ae;margin-bottom:30px;">Специалисты <strong style="font-weight:700;color:#f3f1ed;">ДАПЮ</strong> помогут выбрать модель, размер и цвет поддона и рассчитают стоимость.</p>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <a href="tel:+79200959099" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:#f3f1ed;">
+          <span style="width:42px;height:42px;border-radius:10px;background:#34363b;display:flex;align-items:center;justify-content:center;font-size:18px;">☎</span>
+          <span><span style="display:block;font-size:12px;color:#8e8b85;">Телефон</span><span style="display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;">8 (920) 095-90-99</span></span>
+        </a>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="https://wa.me/79200959099" target="_blank" rel="noopener" style="flex:1;min-width:150px;display:flex;align-items:center;justify-content:center;gap:9px;background:#2f7d4f;color:#fff;padding:12px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s,transform .2s;" style-hover="background:#286b44;transform:translateY(-2px);"><img src="assets/img/e1ae1dc4-da80-4a39-a0cf-c03f0b7accd4.png" alt="" style="width:22px;height:22px;border-radius:5px;display:block;">WhatsApp</a>
+          <a href="https://t.me/+79200959099" target="_blank" rel="noopener" style="flex:1;min-width:150px;display:flex;align-items:center;justify-content:center;gap:9px;background:#2f6f9e;color:#fff;padding:12px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s,transform .2s;" style-hover="background:#285f87;transform:translateY(-2px);"><img src="assets/img/b1b357be-36ad-46c0-b92c-4150b2112c8f.png" alt="" style="width:22px;height:22px;border-radius:50%;display:block;">Telegram</a>
+        </div>
+      </div>
+    </div>
+    <div class="order-form" style="background:#fff;padding:48px;display:flex;flex-direction:column;justify-content:center;">
+      <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+        <form onsubmit="{{ onSubmit }}">
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin-bottom:22px;">Получить консультацию</h3>
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Как вас зовут</label>
+          <input value="{{ name }}" onchange="{{ onName }}" placeholder="Имя" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;" style-focus="border-color:#b8895a;">
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Телефон</label>
+          <input value="{{ phone }}" onchange="{{ onPhone }}" type="tel" placeholder="+7 (___) ___-__-__" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:14px;outline:none;" style-focus="border-color:#b8895a;">
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Email</label>
+          <input value="{{ email }}" onchange="{{ onEmail }}" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="you@example.com" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:8px;outline:none;" style-focus="border-color:#b8895a;">
+          <p style="font-size:12px;color:#8a8782;margin:0 0 22px;">Оставьте телефон <b>или</b> email — свяжемся удобным для вас способом.</p>
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Модель</label>
+          <select aria-label="Модель" value="{{ formModel }}" onchange="{{ onFormModel }}" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;background:#fff;" style-focus="border-color:#b8895a;">
+            <sc-for list="{{ modelOptions }}" as="o" hint-placeholder-count="3">
+              <option value="{{ o.value }}">{{ o.label }}</option>
+            </sc-for>
+          </select>
+          <sc-if value="{{ hasSizes }}" hint-placeholder-val="{{ true }}"><div><label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Размер</label>
+          <select aria-label="Размер" value="{{ formSize }}" onchange="{{ onFormSize }}" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;background:#fff;" style-focus="border-color:#b8895a;">
+            <sc-for list="{{ sizeOptions }}" as="o" hint-placeholder-count="3">
+              <option value="{{ o.value }}">{{ o.label }}</option>
+            </sc-for>
+          </select>
+          </div></sc-if>
+          <sc-if value="{{ hasColors }}" hint-placeholder-val="{{ false }}"><div><label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Цвет</label>
+          <select aria-label="Цвет" value="{{ formColor }}" onchange="{{ onFormColor }}" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;background:#fff;" style-focus="border-color:#b8895a;">
+            <sc-for list="{{ colorOptions }}" as="o" hint-placeholder-count="3">
+              <option value="{{ o.value }}">{{ o.label }}</option>
+            </sc-for>
+          </select>
+          </div></sc-if>
+          
+          <button type="submit" style="width:100%;background:#b8895a;color:#fff;padding:16px;border:none;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;" style-hover="background:#a3784c;">{{ submitLabel }}</button>
+          <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+            <p style="font-size:13px;color:#c0392b;text-align:center;margin-top:12px;">{{ errorText }}</p>
+          </sc-if>
+          <p style="font-size:12px;color:#a09c95;text-align:center;margin-top:14px;">Нажимая кнопку, вы соглашаетесь на обработку персональных данных и <a href="https://poddonvdush.ru/privacy" target="_blank" style="color:#a3784c;">политику конфиденциальности</a>.</p>
+        </form>
+      </sc-if>
+      <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+        <div style="text-align:center;padding:20px 0;">
+          <div style="width:64px;height:64px;border-radius:50%;background:#eef6ef;color:#2f7d4f;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 18px;">✓</div>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;margin-bottom:10px;">Заявка отправлена!</h3>
+          <p style="font-size:15px;color:#6f6c66;line-height:1.5;margin-bottom:22px;">{{ thanksLine }}</p>
+          <button onclick="{{ onReset }}" style="background:#f1ede6;color:#26282c;padding:12px 22px;border:none;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;">Отправить ещё одну</button>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:#1e1f23;color:#a6a39d;">
+  <div style="max-width:1200px;margin:0 auto;padding:54px 24px 40px;">
+    <div class="footer-grid" style="display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:36px;border-bottom:1px solid #34363b;">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+          <img src="assets/img/dapyu-logo.png" alt="ДАПЮ" style="height:40px;width:auto;display:block;">
+        </div>
+        <p style="font-size:14px;line-height:1.6;max-width:320px;"><strong style="color:#f3f1ed;font-weight:700;">ДАПЮ</strong> — душевые поддоны под плитку, мягкие и под искусственный камень.</p>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:600;color:#f3f1ed;margin-bottom:14px;letter-spacing:0.04em;">КОНТАКТЫ</div>
+        <a href="tel:+79200959099" style="display:block;font-size:15px;color:#cfa172;font-weight:600;text-decoration:none;margin-bottom:10px;">8 (920) 095-90-99</a>
+        <div style="display:flex;gap:10px;align-items:center;">
+          <a href="https://wa.me/79200959099" target="_blank" rel="noopener" aria-label="WhatsApp" style="width:30px;height:30px;border-radius:7px;overflow:hidden;display:block;"><img src="assets/img/e1ae1dc4-da80-4a39-a0cf-c03f0b7accd4.png" alt="WhatsApp" style="width:100%;height:100%;display:block;"></a>
+          <a href="https://t.me/+79200959099" target="_blank" rel="noopener" aria-label="Telegram" style="width:30px;height:30px;border-radius:50%;overflow:hidden;display:block;"><img src="assets/img/b1b357be-36ad-46c0-b92c-4150b2112c8f.png" alt="Telegram" style="width:100%;height:100%;display:block;"></a>
+          <a href="#order" aria-label="Чат" style="width:30px;height:30px;border-radius:8px;overflow:hidden;display:block;"><img src="assets/img/6bf6c756-5796-4946-ba24-578578aad770.png" alt="Чат" style="width:100%;height:100%;display:block;"></a>
+        </div>
+        <a href="mailto:info@poddonvdush.ru" style="display:block;font-size:13px;color:#9a9791;text-decoration:none;margin-top:14px;">info@poddonvdush.ru</a>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:600;color:#f3f1ed;margin-bottom:14px;letter-spacing:0.04em;">АДРЕС</div>
+        <p style="font-size:14px;line-height:1.6;">Производство: Калужская область,<br>г. Балабаново, Киевское шоссе, д. 1</p><p style="font-size:14px;line-height:1.6;margin-top:10px;">Склад: Москва,<br>ул. Княжеская, вл. 2</p>
+        <p style="font-size:13px;color:#6b6862;margin-top:10px;">Отправка ТК по РФ и СНГ</p>
+      </div>
+    </div>
+
+    <!-- РЕКВИЗИТЫ КОМПАНИИ -->
+    <div style="padding:28px 0 4px;border-bottom:1px solid #34363b;">
+      <div style="font-size:13px;font-weight:600;color:#f3f1ed;margin-bottom:16px;letter-spacing:0.04em;">РЕКВИЗИТЫ КОМПАНИИ</div>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 40px;font-size:13px;line-height:1.5;max-width:920px;">
+        <div><span style="color:#6b6862;">Название организации:</span> <span style="color:#cdcac4;">ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ "ДМ-ТЕХНОЛОДЖИ"</span></div>
+        <div><span style="color:#6b6862;">Юридический адрес организации:</span> <span style="color:#cdcac4;">127055, РОССИЯ, Г МОСКВА, Г МОСКВА, УЛ ЛЕСНАЯ, Д 63/43, СТР 2 ЭТ/П, КОМ 1/1/2</span></div>
+        <div><span style="color:#6b6862;">ИНН:</span> <span style="color:#cdcac4;">7707465116</span></div>
+        <div><span style="color:#6b6862;">КПП:</span> <span style="color:#cdcac4;">770701001</span></div>
+        <div><span style="color:#6b6862;">ОГРН:</span> <span style="color:#cdcac4;">1227700197295</span></div>
+        <div><span style="color:#6b6862;">Расчетный счет:</span> <span style="color:#cdcac4;">40702810510001040296</span></div>
+        <div><span style="color:#6b6862;">Банк:</span> <span style="color:#cdcac4;">АО "ТИНЬКОФФ БАНК"</span></div>
+        <div><span style="color:#6b6862;">ИНН банка:</span> <span style="color:#cdcac4;">7710140679</span></div>
+        <div><span style="color:#6b6862;">БИК банка:</span> <span style="color:#cdcac4;">044525974</span></div>
+        <div><span style="color:#6b6862;">Корреспондентский счет банка:</span> <span style="color:#cdcac4;">30101810145250000974</span></div>
+        <div><span style="color:#6b6862;">Юридический адрес банка:</span> <span style="color:#cdcac4;">Москва, 127287, ул. Хуторская 2-я, д. 38А, стр. 26</span></div>
+      </div>
+    </div>
+
+    <div style="padding-top:24px;font-size:12px;color:#6b6862;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center;">
+      <span>© 2026 · ДАПЮ · ООО «ДМ-ТЕХНОЛОДЖИ»</span>
+      <span style="display:flex;gap:20px;flex-wrap:wrap;align-items:center;">
+        <a href="https://poddonvdush.ru/privacy" style="color:#cfa172;text-decoration:none;">Политика конфиденциальности</a>
+        <span>Цены носят справочный характер и не являются публичной офертой</span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- floating messengers -->
+<div class="float-msgr" style="position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:13px;">
+  <a href="https://wa.me/79200959099" target="_blank" rel="noopener" aria-label="WhatsApp" style="width:56px;height:56px;border-radius:50%;overflow:hidden;display:block;box-shadow:0 10px 24px rgba(0,0,0,0.28);transition:transform .25s;animation:floatpulse 3s ease-in-out infinite;" style-hover="transform:scale(1.09);"><img src="assets/img/e1ae1dc4-da80-4a39-a0cf-c03f0b7accd4.png" alt="WhatsApp" style="width:100%;height:100%;display:block;"></a>
+  <a href="https://t.me/+79200959099" target="_blank" rel="noopener" aria-label="Telegram" style="width:56px;height:56px;border-radius:50%;overflow:hidden;display:block;box-shadow:0 10px 24px rgba(0,0,0,0.28);transition:transform .25s;" style-hover="transform:scale(1.09);"><img src="assets/img/b1b357be-36ad-46c0-b92c-4150b2112c8f.png" alt="Telegram" style="width:100%;height:100%;display:block;"></a>
+  <a href="#order" aria-label="Написать в чат" style="width:56px;height:56px;border-radius:50%;overflow:hidden;display:block;box-shadow:0 10px 24px rgba(0,0,0,0.28);transition:transform .25s;" style-hover="transform:scale(1.09);"><img src="assets/img/6bf6c756-5796-4946-ba24-578578aad770.png" alt="Чат" style="width:100%;height:100%;display:block;"></a>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="">
+
+// ЖИВОЙ ВВОД (onPhone). Чистим до «+цифры», префикс 8→7 правим только у полного
+// 11-значного номера. ВАЖНО: здесь НЕЛЬЗЯ до-заполнять недостающие цифры (не подставлять
+// «7» для 10 цифр) — иначе при стирании номер каждый раз доводится до 11 и слева наматываются
+// семёрки. Недостающий код страны подставляем один раз при отправке (normPhone).
+function maskPhone(raw) {
+  let d = String(raw || '').replace(/\D/g, '');
+  if (d.length === 11 && d[0] === '8') d = '7' + d.slice(1);
+  d = d.slice(0, 15);
+  return d ? '+' + d : (String(raw).trim() === '+' ? '+' : '');
+}
+
+// ФИНАЛЬНАЯ нормализация при отправке. Код страны 7 — по умолчанию:
+//  · 8XXXXXXXXXX (11 цифр)  → +7XXXXXXXXXX
+//  · 9XXXXXXXXX  (10 цифр)  → +79XXXXXXXXX (человек не набрал 7/8 — подставляем 7)
+//  · уже есть код страны (+7…/+375…/+49…) — оставляем как есть.
+function normPhone(raw) {
+  let d = String(raw || '').replace(/\D/g, '');
+  if (!d) return '';
+  if (d.length === 11 && d[0] === '8') d = '7' + d.slice(1);
+  else if (d.length === 10) d = '7' + d;
+  d = d.slice(0, 15);
+  return '+' + d;
+}
+
+class Component extends DCLogic {
+  state = { sel: { izi: '1200x900', soft: '1200x900', stone: '1200x900' }, name: '', phone: '', email: '', formModel: 'izi', formSize: '1200x900', formColor: 'белый', submitted: false, sending: false, error: '' };
+
+  fmt(n) { return n.toLocaleString('ru-RU'); }
+
+  componentDidMount() {
+    try { this.startAnimations(); } catch (err) { document.documentElement.classList.remove('anim'); }
+    // Аналитику посещений ведёт Яндекс.Метрика (см. <head>), отдельный трекер не нужен.
+    try {
+      const els = Array.from(document.querySelectorAll('[data-reveal]'));
+      els.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(28px)';
+        el.style.transition = 'opacity .6s ease, transform .6s cubic-bezier(.4,0,.2,1)';
+      });
+      this._io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          const el = e.target;
+          const sibs = Array.from(el.parentElement.children).filter(c => c.hasAttribute('data-reveal'));
+          const idx = Math.max(0, sibs.indexOf(el));
+          setTimeout(() => { el.style.opacity = '1'; el.style.transform = 'none'; }, idx * 80);
+          this._io.unobserve(el);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => this._io.observe(el));
+    } catch (err) {}
+  }
+
+  startAnimations() {
+    // Нет поддержки или включено «Уменьшение движения» — всё сразу видно, без анимаций.
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const els = document.querySelectorAll('.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model,.pl');
+    this._anim = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        this._anim.unobserve(e.target);
+      });
+    }, { threshold: 0.12 });
+    document.documentElement.classList.add('anim');
+    els.forEach(el => this._anim.observe(el));
+  }
+
+  componentWillUnmount() {
+    if (this._anim) this._anim.disconnect();
+    if (this._io) this._io.disconnect();
+  }
+
+  renderVals() {
+    const s = this.state;
+
+    // Прайс из ТЗ заказчика (декабрь 2026). Формат: [длина, ширина, цена], толщина 30 мм.
+    // [длина, ширина, цена, размер и цена дословно как в ТЗ]
+    const PRICES = {
+      izi: [[1000, 900, 8500, "1000х900х30 мм", "цена 8500 рублей"],
+             [1200, 900, 10500, "1200х900х30 мм", "цена 10500 рублей"],
+             [1400, 900, 12500, "1400х900х30 мм", "цена 12500 рублей"]],
+      soft: [[1400, 900, 39000, "1400х900х30мм", "39000 рублей"],
+             [1300, 900, 35000, "1300х900х30мм", "35000 рублей"],
+             [1200, 900, 32000, "1200х900х30мм", "32000 рублей"],
+             [1100, 900, 30000, "1100х900х30мм", "30000 рублей"],
+             [1000, 900, 28000, "1000х900х30мм", "28000 рублей"],
+             [900, 900, 25000, "900х900х30мм", "25000 рублей"],
+             [1400, 800, 36000, "1400х800х30мм", "36000 рублей"],
+             [1300, 800, 34000, "1300х800х30мм", "34000 рублей"],
+             [1200, 800, 32000, "1200х800х30мм", "32000 рублей"],
+             [1100, 800, 30000, "1100х800х30мм", "30000 рублей"],
+             [1000, 800, 27000, "1000х800х30мм", "27000 рублей"],
+             [900, 800, 24000, "900х800х30мм", "24000 рублей"]],
+      stone: [[1400, 900, 22000, "1400х900х30мм", "цена 22000 рублей"],
+             [1300, 900, 20000, "1300х900х30мм", "цена 20000 рублей"],
+             [1200, 900, 17500, "1200х900х30мм", "17500 рублей"],
+             [1100, 900, 16500, "1100х900х30мм", "16500 рублей"],
+             [1000, 900, 15500, "1000х900х30мм", "15500 рублей"],
+             [900, 900, 12000, "900х900х30мм", "12000 рублей"],
+             [1400, 800, 21000, "1400х800х30мм", "21000 рублей"],
+             [1300, 800, 19000, "1300х800х30мм", "19000 рублей"],
+             [1200, 800, 17500, "1200х800х30мм", "17500 рублей"],
+             [1100, 800, 16500, "1100х800х30мм", "16500 рублей"],
+             [1000, 800, 14500, "1000х800х30мм", "14500 рублей"],
+             [900, 800, 11500, "900х800х30мм", "11500 рублей"]],
+      other: [],
+    };
+    const MODEL_NAMES = { izi: 'ИЗИ', soft: 'СОФТ ТРЭЙ', stone: 'СТОУН', other: 'Другой вопрос / сотрудничество' };
+    const pick = (model, size) => this.setState(st => ({
+      formModel: model,
+      formSize: size || (st.formModel === model ? st.formSize : 'other'),
+    }));
+    const rowsFor = (model, width) => PRICES[model].filter(r => r[1] === width).map(([l, w, price, dim, priceLabel]) => {
+      const key = l + 'x' + w, on = s.sel[model] === key;
+      return {
+        dim, priceLabel, cls: on ? 'pk-row is-on' : 'pk-row', pressed: on ? 'true' : 'false',
+        onPick: () => this.setState(st => ({ sel: { ...st.sel, [model]: key } })),
+      };
+    });
+    // Панель справа: выбранный размер, поддон в масштабе (1400 мм = 100% высоты) и кнопка.
+    const panelFor = (model) => {
+      const [l, w, , dim, priceLabel] = PRICES[model].find(r => r[0] + 'x' + r[1] === s.sel[model]);
+      return {
+        [model + 'Dim']: dim, [model + 'Price']: priceLabel,
+        [model + 'W']: (w / 5) + 'px', [model + 'H']: (l / 5) + 'px',
+        [model + 'Buy']: () => pick(model, s.sel[model]),
+      };
+    };
+    const HEX = { 'белый': '#ece9e3', 'серый': '#85827e', 'чёрный': '#2b2b2d' };
+    const swatches = Object.keys(HEX).map(c => ({
+      label: c, hex: HEX[c], cls: s.formColor === c ? 'pk-sw is-on' : 'pk-sw',
+      onPick: () => this.setState({ formColor: c }),
+    }));
+
+    const trayRows = rowsFor('izi', 900);
+
+    const modelOptions = Object.keys(MODEL_NAMES).map(value => ({ value, label: MODEL_NAMES[value] }));
+    const sizeOptions = PRICES[s.formModel].map(([l, w, price]) => ({
+      value: l + 'x' + w, label: l + ' × ' + w + ' мм — ' + this.fmt(price) + ' ₽',
+    })).concat([{ value: 'other', label: 'Другой / не знаю — подскажите' }]);
+    const colorOptions = ['белый', 'серый', 'чёрный'].map(value => ({ value, label: value[0].toUpperCase() + value.slice(1) }));
+    const hasColors = s.formModel === 'soft' || s.formModel === 'stone';
+    const firstName = (s.name || '').trim().split(' ')[0];
+    const thanksLine = (firstName ? firstName + ', спасибо! ' : 'Спасибо! ') + 'Мы перезвоним вам в ближайшее время и поможем подобрать поддон.';
+
+    return {
+      trayRows, swatches, trayHex: HEX[s.formColor],
+      ...panelFor('izi'), ...panelFor('soft'), ...panelFor('stone'),
+      soft900: rowsFor('soft', 900), soft800: rowsFor('soft', 800),
+      stone900: rowsFor('stone', 900), stone800: rowsFor('stone', 800),
+      
+      modelOptions, colorOptions, hasColors,
+      hasSizes: s.formModel !== 'other',
+      formModel: s.formModel, formColor: s.formColor,
+      onFormModel: (e) => pick(e.target.value),
+      onFormColor: (e) => this.setState({ formColor: e.target.value }),
+      sizeOptions,
+      name: s.name, phone: s.phone, email: s.email, formSize: s.formSize,
+      onName: (e) => this.setState({ name: e.target.value }),
+      onPhone: (e) => this.setState({ phone: maskPhone(e.target.value) }),
+      onEmail: (e) => this.setState({ email: e.target.value }),
+      onFormSize: (e) => this.setState({ formSize: e.target.value }),
+      onSubmit: (e) => {
+        e.preventDefault();
+        if (s.sending) return;
+        const nm = (s.name || '').trim();
+        const ph = normPhone(s.phone);
+        const em = (s.email || '').trim();
+        const phoneOk = ph.replace(/\D/g, '').length >= 11;
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+        if (!nm) {
+          this.setState({ error: 'Пожалуйста, укажите ваше имя.' });
+          return;
+        }
+        if (!phoneOk && !emailOk) {
+          this.setState({ error: 'Укажите номер телефона полностью или email — чтобы мы могли связаться.' });
+          return;
+        }
+        const sizeText = s.formSize === 'other' ? 'размер уточнить' : s.formSize.replace('x', '×') + ' мм';
+        const sizeLabel = [MODEL_NAMES[s.formModel], s.formModel !== 'other' && sizeText, hasColors && s.formColor]
+          .filter(Boolean).join(', ');
+        this.setState({ error: 'Это тестовая версия: заявка не отправлена. Выбрано: ' + sizeLabel });
+      },
+      onReset: () => this.setState({ submitted: false, sending: false, error: '', name: '', phone: '', email: '' }),
+      submitted: s.submitted,
+      notSubmitted: !s.submitted,
+      submitLabel: s.sending ? 'Отправляем…' : 'Отправить заявку',
+      hasError: !!s.error,
+      errorText: s.error,
+      thanksLine,
+    };
+  }
+}
+</script>
+
+
+</body></html>

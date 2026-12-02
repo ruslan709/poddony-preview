@@ -9,7 +9,7 @@
 <meta name="description" content="Душевые поддоны от производителя ДАПЮ: ИЗИ под плитку, мягкие СОФТ ТРЭЙ и СТОУН под искусственный камень. Размеры, цены, монтаж.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="styles.css?v=2">
-<link rel="stylesheet" href="styles-main.css?v=18">
+<link rel="stylesheet" href="styles-main.css?v=19">
 <!-- React грузится локально из /vendor; dc-runtime использует его и не идёт в CDN -->
 <!-- Пути от корня (/) — чтобы стили и скрипты грузились при любом виде адреса -->
 <!-- ?v=N — версия против кеша reg.ru (45 дней). Меняешь css/dc-runtime.js — увеличь номер. -->
@@ -40,9 +40,9 @@
       </span>
     </a>
     <nav class="hdr-nav" style="display:flex;align-items:center;gap:26px;">
-      <a href="#izi" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">ИЗИ</a>
-      <a href="#soft" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">СОФТ ТРЭЙ</a>
-      <a href="#stone" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">СТОУН</a>
+      <a href="#izi" data-m="izi" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">ИЗИ</a>
+      <a href="#soft" data-m="soft" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">СОФТ ТРЭЙ</a>
+      <a href="#stone" data-m="stone" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">СТОУН</a>
       <a href="#contacts" class="nav-sec" style="font-size:14px;font-weight:600;color:#54524e;text-decoration:none;">Контакты</a>
       <a href="tel:+79200959099" class="hdr-phone" style="display:flex;flex-direction:column;line-height:1.1;text-decoration:none;color:#26282c;text-align:right;">
         <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:16px;">8 (920) 095-90-99</span>
@@ -51,6 +51,7 @@
       <a href="#order" style="background:#b8895a;color:#fff;padding:11px 20px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;" style-hover="background:#a3784c;">Оставить заявку</a>
     </nav>
   </div>
+  <nav class="m-switch" aria-label="Модели"><a href="#izi" data-m="izi">ИЗИ</a><a href="#soft" data-m="soft">СОФТ ТРЭЙ</a><a href="#stone" data-m="stone">СТОУН</a></nav>
 </header>
 
 <!-- ===== HERO ===== -->
@@ -90,6 +91,7 @@
     <div class="pk-panel"><div class="pk-stage" aria-hidden="true"><div class="pk-tray" style="width:{{ iziW }};height:{{ iziH }};background-color:#4b4e53;"><i></i><i></i><i></i><i></i><u></u></div></div>
       <div class="pk-sum"><span>{{ iziDim }}</span><b>{{ iziPrice }}</b></div>
       <a class="pk-buy" href="#order" onclick="{{ iziBuy }}"><span>Заказать поддон</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div>
+  <div class="m-others"><p class="m-others-h">Посмотрите также</p><div class="m-others-row"><a class="m-other" href="#soft"><span class="m-other-pic "><img loading="lazy" decoding="async" src="assets/img/beach-hero.jpg" alt=""></span><span class="m-other-txt"><b>СОФТ ТРЭЙ</b><span>Мягкие душевые поддоны</span><i>от 24000 ₽</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a class="m-other" href="#stone"><span class="m-other-pic m-other-pic--white"><img loading="lazy" decoding="async" src="assets/img/stone-card.jpg" alt=""></span><span class="m-other-txt"><b>СТОУН</b><span>Душевые поддоны под искусственный камень</span><i>от 11500 ₽</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div><a class="m-drain-link" href="#drain">Схема расположения сливного отверстия <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
   <div class="m-cut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l12-1v8l-2-1.4-2 1.6-2-1.6-2 1.6-2-1.6-2 1z"/><path d="M14 6.5h5a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-5z"/><rect x="17" y="10" width="2.4" height="4" rx="1"/></svg><p>При необходимости Вы можете самостоятельно подрезать душевой поддон до нужного Вам размера, лобзиком либо болгаркой. <b>Разноуклонка сохранится.</b></p></div>
 </div></section>
 
@@ -116,6 +118,7 @@
     <div class="pk-panel"><div class="pk-stage" aria-hidden="true"><div class="pk-tray" style="width:{{ softW }};height:{{ softH }};background-color:{{ trayHex }};"><i></i><i></i><i></i><i></i><u></u></div></div><div class="pk-colors"><sc-for list="{{ swatches }}" as="c" hint-placeholder-count="3"><button type="button" class="{{ c.cls }}" aria-label="{{ c.label }}" title="{{ c.label }}" onclick="{{ c.onPick }}" style="background:{{ c.hex }};"></button></sc-for></div>
       <div class="pk-sum"><span>{{ softDim }}</span><b>{{ softPrice }}</b></div>
       <a class="pk-buy" href="#order" onclick="{{ softBuy }}"><span>Купить</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div>
+  <div class="m-others"><p class="m-others-h">Посмотрите также</p><div class="m-others-row"><a class="m-other" href="#izi"><span class="m-other-pic "><img loading="lazy" decoding="async" src="assets/img/poddon-plitka-seryi-mramor.jpg" alt=""></span><span class="m-other-txt"><b>ИЗИ</b><span>Душевые поддоны под отделку (под плитку)</span><i>от 8500 ₽</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a class="m-other" href="#stone"><span class="m-other-pic m-other-pic--white"><img loading="lazy" decoding="async" src="assets/img/stone-card.jpg" alt=""></span><span class="m-other-txt"><b>СТОУН</b><span>Душевые поддоны под искусственный камень</span><i>от 11500 ₽</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div><a class="m-drain-link" href="#drain">Схема расположения сливного отверстия <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
 </div></section>
 
 <!-- ===== СТОУН ===== -->
@@ -138,8 +141,26 @@
   <div class="m-wrap"><div class="m-picker m-picker--2"><div class="pk-list"><div class="pk-col"><sc-for list="{{ stone900 }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div><div class="pk-col"><sc-for list="{{ stone800 }}" as="r" hint-placeholder-count="3"><button type="button" class="{{ r.cls }}" aria-pressed="{{ r.pressed }}" onclick="{{ r.onPick }}"><span>{{ r.dim }}</span><b>{{ r.priceLabel }}</b></button></sc-for></div></div>
     <div class="pk-panel"><div class="pk-stage" aria-hidden="true"><div class="pk-tray" style="width:{{ stoneW }};height:{{ stoneH }};background-color:{{ trayHex }};"><i></i><i></i><i></i><i></i><u></u></div></div><div class="pk-colors"><sc-for list="{{ swatches }}" as="c" hint-placeholder-count="3"><button type="button" class="{{ c.cls }}" aria-label="{{ c.label }}" title="{{ c.label }}" onclick="{{ c.onPick }}" style="background:{{ c.hex }};"></button></sc-for></div>
       <div class="pk-sum"><span>{{ stoneDim }}</span><b>{{ stonePrice }}</b></div>
-      <a class="pk-buy" href="#order" onclick="{{ stoneBuy }}"><span>Купить поддон</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div></div>
+      <a class="pk-buy" href="#order" onclick="{{ stoneBuy }}"><span>Купить поддон</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div>
+  <div class="m-others"><p class="m-others-h">Посмотрите также</p><div class="m-others-row"><a class="m-other" href="#izi"><span class="m-other-pic "><img loading="lazy" decoding="async" src="assets/img/poddon-plitka-seryi-mramor.jpg" alt=""></span><span class="m-other-txt"><b>ИЗИ</b><span>Душевые поддоны под отделку (под плитку)</span><i>от 8500 ₽</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a class="m-other" href="#soft"><span class="m-other-pic "><img loading="lazy" decoding="async" src="assets/img/beach-hero.jpg" alt=""></span><span class="m-other-txt"><b>СОФТ ТРЭЙ</b><span>Мягкие душевые поддоны</span><i>от 24000 ₽</i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div><a class="m-drain-link" href="#drain">Схема расположения сливного отверстия <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div>
 </section>
+
+<!-- ===== СЛИВ (для всех моделей) ===== -->
+<section id="drain" class="m-white m-sec"><div class="m-wrap m-drain">
+  <figure class="m-drain-pic"><img loading="lazy" decoding="async" src="assets/img/chertezh-sliv.jpg" alt="Чертёж: расположение сливного отверстия относительно краёв поддона 900×900 мм"><figcaption>Пример для поддона 900×900 мм</figcaption></figure>
+  <div><h2 class="m-h2">Расположение сливного отверстия</h2><p class="m-text">Одинаково для всех моделей: ИЗИ, СОФТ ТРЭЙ и СТОУН.</p>
+    <ul class="m-dims"><li><b>180 мм</b><span>от края поддона до лючка</span></li><li><b>140×140 мм</b><span>лючок</span></li><li><b>Ø 90 мм</b><span>сливное отверстие</span></li></ul></div>
+</div></section>
+
+<!-- ===== ДОКУМЕНТЫ ===== -->
+<section id="docs" class="m-sand m-sec"><div class="m-wrap">
+  <h2 class="m-h2">Сертификаты и документы</h2>
+  <div class="m-docs">
+    <a class="m-doc" href="assets/files/sertifikat-sootvetstviya.pdf" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="assets/img/doc-sertifikat-sootvetstviya.jpg" alt=""><b>Сертификат соответствия</b><span>ИЗИ, СОФТ ТРЭЙ, СТОУН · до 23.11.2029</span><i>PDF · 0,9 МБ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></a>
+    <a class="m-doc" href="assets/files/pismo-organa-po-sertifikacii.pdf" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="assets/img/doc-pismo-organa-po-sertifikacii.jpg" alt=""><b>Письмо органа по сертификации</b><span>душевые поддоны не подлежат обязательной сертификации</span><i>PDF · 50 КБ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></a>
+    <a class="m-doc" href="assets/files/tu-poddony-dushevye.doc" download><img loading="lazy" decoding="async" src="assets/img/doc-tu.jpg" alt=""><b>Технические условия</b><span>ТУ 22.23.12-001-71736383-2026</span><i>DOC · 350 КБ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></a>
+  </div>
+</div></section>
 
 <!-- ===== КОНТАКТЫ ===== -->
 <section id="contacts" class="m-white m-sec"><div class="m-wrap"><div class="m-pair">
@@ -147,7 +168,7 @@
     <p class="m-addr"><b>Производство ДАПЮ находится по адресу:</b><br>Калужская область, город Балабаново Киевское шоссе д.1</p>
     <p class="m-addr"><b>Адрес склада в Москве:</b> ул. Княжеская вл.2</p>
     <p class="m-addr"><a class="m-tel" href="tel:+79200959099">8920 095 90 99</a></p>
-    <p class="m-note"><b>Вся продукция сертифицирована</b></p></div>
+    <p class="m-note"><a href="#docs"><b>Вся продукция сертифицирована</b></a></p></div>
   <div class="m-table m-dark"><h2 class="m-h3">Приглашаем к сотрудничеству магазины, дизайнеров, застройщиков</h2><div class="m-btns"><a class="m-btn" href="tel:+79200959099">8920 095 90 99</a></div></div>
 </div></div></section>
 <div style="height:80px;"></div>
@@ -316,6 +337,7 @@ class Component extends DCLogic {
   fmt(n) { return n.toLocaleString('ru-RU'); }
 
   componentDidMount() {
+    try { this.watchModel(); } catch (err) {}
     try { this.startAnimations(); } catch (err) { document.documentElement.classList.remove('anim'); }
     // Аналитику посещений ведёт Яндекс.Метрика (см. <head>), отдельный трекер не нужен.
     try {
@@ -343,7 +365,7 @@ class Component extends DCLogic {
     // Нет поддержки или включено «Уменьшение движения» — всё сразу видно, без анимаций.
     if (!('IntersectionObserver' in window)) return;
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const els = document.querySelectorAll('.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model,.pl');
+    const els = document.querySelectorAll('.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model,.m-others,.m-drain,.m-docs,.pl');
     this._anim = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (!e.isIntersecting) return;
@@ -355,7 +377,24 @@ class Component extends DCLogic {
     els.forEach(el => this._anim.observe(el));
   }
 
+  watchModel() {
+    // Подсветка текущей модели в шапке: по тому, какой раздел сейчас под шапкой
+    const marks = ['izi', 'soft', 'stone', 'drain'].map(id => document.getElementById(id)).filter(Boolean);
+    const links = document.querySelectorAll('[data-m]');
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      let cur = '';
+      marks.forEach(el => { if (el.getBoundingClientRect().top < innerHeight * 0.35) cur = el.id; });
+      links.forEach(a => a.classList.toggle('on', a.dataset.m === cur));
+    };
+    this._onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', this._onScroll, { passive: true });
+    update();
+  }
+
   componentWillUnmount() {
+    if (this._onScroll) removeEventListener('scroll', this._onScroll);
     if (this._anim) this._anim.disconnect();
     if (this._io) this._io.disconnect();
   }

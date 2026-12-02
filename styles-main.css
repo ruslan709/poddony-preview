@@ -190,8 +190,8 @@
    Скрытое состояние есть только при html.anim (ставит скрипт): без JS и
    при «Уменьшении движения» всё видно сразу.
    ===================================================================== */
-.anim :is(.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model):not(.in){opacity:0}
-.anim :is(.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model).in{animation:rise .7s ease-out backwards}
+.anim :is(.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model,.m-others,.m-drain,.m-docs):not(.in){opacity:0}
+.anim :is(.m-h2,.m-lead,.m-bento,.m-pipe,.m-big,.m-say,.m-chain,.m-cards,.m-finale,.m-kit2,.m-picker,.m-table,.m-model,.m-others,.m-drain,.m-docs).in{animation:rise .7s ease-out backwards}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}}
 
 .pl{display:inline-block;position:relative;transform-origin:50% 80%}
@@ -382,4 +382,66 @@
   .m-call{gap:12px;margin-top:18px;padding:6px 18px 6px 6px;border-radius:16px;box-shadow:0 12px 24px -10px rgba(0,0,0,.6)}
   .m-call svg{width:42px;height:42px;padding:11px;border-radius:11px}
   .m-call b{font-size:23px;letter-spacing:-.02em}
+}
+
+/* --- переключатель моделей в шапке --- */
+.nav-sec[data-m]{padding:8px 14px;border-radius:100px;transition:background .2s,color .2s}
+.nav-sec[data-m].on{background:#26282c;color:#fff!important}
+.m-switch{display:none}
+@media(max-width:980px){
+  .m-switch{display:flex;gap:6px;padding:0 16px 10px;overflow-x:auto;scrollbar-width:none}
+  .m-switch a{flex:1;min-width:max-content;padding:9px 12px;border-radius:100px;border:1.5px solid #ddd6cb;background:#fff;color:#26282c;font-size:15px;font-weight:700;text-align:center;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+  .m-switch a.on{background:#26282c;border-color:#26282c;color:#fff}
+}
+[id]{scroll-margin-top:84px}
+@media(max-width:980px){[id]{scroll-margin-top:136px}}
+
+/* --- «Посмотрите также» --- */
+.m-others{margin-top:44px}
+.m-others-h{font:800 26px/1.2 'Bricolage Grotesque',sans-serif;margin-bottom:16px}
+.m-dark .m-others-h{color:#fff}
+.m-others-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.m-other{display:grid;grid-template-columns:150px minmax(0,1fr) 52px;gap:20px;align-items:center;padding:12px 18px 12px 12px;border-radius:24px;background:#fff;border:1.5px solid #e0d9cf;color:#26282c;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.m-other:hover{border-color:#99693b;transform:translateY(-3px);box-shadow:0 18px 30px -20px rgba(38,40,44,.5)}
+.m-other-pic{display:block;aspect-ratio:7/5;border-radius:16px;overflow:hidden;background:#dcdcdd}
+.m-other-pic img{display:block;width:100%;height:100%;object-fit:contain}
+.m-other-pic--white{background:#fcfcfc}
+.m-other-txt{display:flex;flex-direction:column;gap:4px}
+.m-other-txt b{font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
+.m-other-txt span{font-size:16px;line-height:1.35;color:#6b6862}
+.m-other-txt i{font-style:normal;font-weight:800;font-size:19px;color:#99693b}
+.m-other>svg{width:52px;height:52px;padding:14px;border-radius:14px;background:#26282c;color:#fff}
+.m-drain-link{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:18px;font-weight:700;color:#7d5228;text-decoration:none;border-bottom:2px solid rgba(125,82,40,.3)}
+.m-drain-link svg{width:20px;height:20px}
+.m-drain-link:hover{border-color:#7d5228}
+
+/* --- чертёж слива --- */
+.m-drain{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.m-drain-pic{background:#fff;border:1px solid #e0d9cf;border-radius:26px;padding:22px}
+.m-drain-pic img{display:block;width:100%;height:auto}
+.m-drain-pic figcaption{margin-top:10px;text-align:center;font-size:16px;color:#6b6862}
+.m-dims{list-style:none;display:grid;gap:12px;margin-top:28px}
+.m-dims li{display:flex;align-items:baseline;gap:18px;padding:18px 24px;border-radius:20px;background:#26282c;color:#fff}
+.m-dims b{flex:none;min-width:5.6em;font:800 34px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;color:#e3b27f}
+.m-dims span{font-size:20px;line-height:1.3}
+
+/* --- документы --- */
+.m-docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.m-doc{display:flex;flex-direction:column;padding:18px 18px 22px;border-radius:26px;background:#fff;border:1.5px solid #e0d9cf;color:#26282c;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.m-doc:hover{border-color:#99693b;transform:translateY(-3px);box-shadow:0 18px 30px -20px rgba(38,40,44,.5)}
+.m-doc img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:14px;border:1px solid #ece6dc;margin-bottom:18px;background:#fff}
+.m-doc b{font:800 24px/1.15 'Bricolage Grotesque',sans-serif;letter-spacing:-.01em}
+.m-doc span{margin-top:6px;font-size:16px;line-height:1.35;color:#6b6862}
+.m-doc i{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:16px;font-style:normal;font-weight:800;font-size:16px;color:#99693b}
+.m-doc i svg{width:40px;height:40px;padding:10px;border-radius:12px;background:#26282c;color:#fff}
+.m-note a{color:inherit;text-decoration:underline;text-decoration-color:#b8895a;text-underline-offset:4px}
+@media(max-width:980px){.m-drain{grid-template-columns:minmax(0,1fr);gap:28px}.m-others-row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+  .m-other{grid-template-columns:96px minmax(0,1fr) 40px;gap:14px;padding:10px 12px 10px 10px;border-radius:20px}
+  .m-other-txt b{font-size:22px}.m-other-txt span{font-size:14px}.m-other-txt i{font-size:17px}
+  .m-other>svg{width:40px;height:40px;padding:10px;border-radius:11px}
+  .m-dims b{font-size:27px}.m-dims span{font-size:17px}.m-dims li{padding:16px 18px}
+  .m-docs{grid-template-columns:minmax(0,1fr);gap:14px}
+  .m-doc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;align-items:start}
+  .m-doc img{grid-row:1/4;margin:0}.m-doc b{font-size:19px}.m-doc span{font-size:14px;margin:0}.m-doc i{padding-top:6px}
 }

@@ -445,3 +445,18 @@
   .m-doc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;align-items:start}
   .m-doc img{grid-row:1/4;margin:0}.m-doc b{font-size:19px}.m-doc span{font-size:14px;margin:0}.m-doc i{padding-top:6px}
 }
+
+/* --- всплывающая форма «Оставить заявку» --- */
+.m-modal{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:16px;background:rgba(18,19,22,.62);backdrop-filter:blur(4px);animation:m-fade .2s ease-out}
+.m-modal-box{position:relative;width:min(480px,100%);max-height:calc(100svh - 32px);overflow:auto;padding:40px 34px 30px;border-radius:26px;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:m-pop .25s ease-out}
+.m-modal-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:12px;background:#f1ede6;color:#26282c;font-size:28px;line-height:1;cursor:pointer}
+.m-modal-x:hover{background:#e6dfd3}
+@keyframes m-fade{from{opacity:0}}
+@keyframes m-pop{from{opacity:0;transform:translateY(18px) scale(.97)}}
+@media(max-width:640px){.m-modal{align-items:end;padding:0}.m-modal-box{width:100%;max-height:92svh;padding:34px 20px 24px;border-radius:24px 24px 0 0}}
+@media(prefers-reduced-motion:reduce){.m-modal,.m-modal-box{animation:none}}
+
+/* Шапка закреплена при прокрутке. Обёртка страницы с overflow-x:hidden создавала свой
+   контейнер прокрутки, и sticky не работал (так было ещё на старой главной).
+   clip обрезает так же, но не мешает sticky. В старых браузерах остаётся hidden. */
+@supports (overflow:clip){#dc-root .sc-host>div{overflow-x:clip!important;overflow-y:visible!important}}

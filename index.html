@@ -9,7 +9,7 @@
 <meta name="description" content="Душевые поддоны от производителя ДАПЮ: ИЗИ под плитку, мягкие СОФТ ТРЭЙ и СТОУН под искусственный камень. Размеры, цены, монтаж.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="styles.css?v=2">
-<link rel="stylesheet" href="styles-main.css?v=21">
+<link rel="stylesheet" href="styles-main.css?v=24">
 <!-- React грузится локально из /vendor; dc-runtime использует его и не идёт в CDN -->
 <!-- Пути от корня (/) — чтобы стили и скрипты грузились при любом виде адреса -->
 <!-- ?v=N — версия против кеша reg.ru (45 дней). Меняешь css/dc-runtime.js — увеличь номер. -->
@@ -48,7 +48,7 @@
         <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:16px;">8 (920) 095-90-99</span>
         <span style="font-size:11px;color:#8a8782;">Звонок бесплатный</span>
       </a>
-      <a href="#order" style="background:#b8895a;color:#fff;padding:11px 20px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;" style-hover="background:#a3784c;">Оставить заявку</a>
+      <a href="#order" onclick="{{ onOpenForm }}" style="background:#b8895a;color:#fff;padding:11px 20px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;" style-hover="background:#a3784c;">Оставить заявку</a>
     </nav>
   </div>
   <nav class="m-switch" aria-label="Модели"><a href="#izi" data-m="izi">ИЗИ</a><a href="#soft" data-m="soft">СОФТ ТРЭЙ</a><a href="#stone" data-m="stone">СТОУН</a></nav>
@@ -296,6 +296,50 @@
   </div>
 </footer>
 
+<!-- всплывающая форма -->
+<sc-if value="{{ formOpen }}" hint-placeholder-val="{{ false }}">
+<div class="m-modal" role="dialog" aria-modal="true" aria-label="Оставить заявку" onclick="{{ onCloseForm }}">
+  <div class="m-modal-box" onclick="{{ onStay }}">
+    <button type="button" class="m-modal-x" aria-label="Закрыть" onclick="{{ onCloseForm }}">×</button>
+    <form onsubmit="{{ onSubmit }}">
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin-bottom:22px;">Получить консультацию</h3>
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Как вас зовут</label>
+          <input value="{{ name }}" onchange="{{ onName }}" placeholder="Имя" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;" style-focus="border-color:#b8895a;">
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Телефон</label>
+          <input value="{{ phone }}" onchange="{{ onPhone }}" type="tel" placeholder="+7 (___) ___-__-__" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:14px;outline:none;" style-focus="border-color:#b8895a;">
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Email</label>
+          <input value="{{ email }}" onchange="{{ onEmail }}" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="you@example.com" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:8px;outline:none;" style-focus="border-color:#b8895a;">
+          <p style="font-size:12px;color:#8a8782;margin:0 0 22px;">Оставьте телефон <b>или</b> email — свяжемся удобным для вас способом.</p>
+          <label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Модель</label>
+          <select aria-label="Модель" value="{{ formModel }}" onchange="{{ onFormModel }}" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;background:#fff;" style-focus="border-color:#b8895a;">
+            <sc-for list="{{ modelOptions }}" as="o" hint-placeholder-count="3">
+              <option value="{{ o.value }}">{{ o.label }}</option>
+            </sc-for>
+          </select>
+          <sc-if value="{{ hasSizes }}" hint-placeholder-val="{{ true }}"><div><label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Размер</label>
+          <select aria-label="Размер" value="{{ formSize }}" onchange="{{ onFormSize }}" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;background:#fff;" style-focus="border-color:#b8895a;">
+            <sc-for list="{{ sizeOptions }}" as="o" hint-placeholder-count="3">
+              <option value="{{ o.value }}">{{ o.label }}</option>
+            </sc-for>
+          </select>
+          </div></sc-if>
+          <sc-if value="{{ hasColors }}" hint-placeholder-val="{{ false }}"><div><label style="display:block;font-size:13px;font-weight:600;color:#6f6c66;margin-bottom:7px;">Цвет</label>
+          <select aria-label="Цвет" value="{{ formColor }}" onchange="{{ onFormColor }}" style="width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:10px;font-size:15px;margin-bottom:18px;outline:none;background:#fff;" style-focus="border-color:#b8895a;">
+            <sc-for list="{{ colorOptions }}" as="o" hint-placeholder-count="3">
+              <option value="{{ o.value }}">{{ o.label }}</option>
+            </sc-for>
+          </select>
+          </div></sc-if>
+          
+          <button type="submit" style="width:100%;background:#b8895a;color:#fff;padding:16px;border:none;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;" style-hover="background:#a3784c;">{{ submitLabel }}</button>
+          <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+            <p style="font-size:13px;color:#c0392b;text-align:center;margin-top:12px;">{{ errorText }}</p>
+          </sc-if>
+          <p style="font-size:12px;color:#a09c95;text-align:center;margin-top:14px;">Нажимая кнопку, вы соглашаетесь на обработку персональных данных и <a href="https://poddonvdush.ru/privacy" target="_blank" style="color:#a3784c;">политику конфиденциальности</a>.</p>
+        </form>
+  </div>
+</div>
+</sc-if>
 <!-- floating messengers -->
 <div class="float-msgr" style="position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:13px;">
   <a href="https://wa.me/79200959099" target="_blank" rel="noopener" aria-label="WhatsApp" style="width:56px;height:56px;border-radius:50%;overflow:hidden;display:block;box-shadow:0 10px 24px rgba(0,0,0,0.28);transition:transform .25s;animation:floatpulse 3s ease-in-out infinite;" style-hover="transform:scale(1.09);"><img src="assets/img/e1ae1dc4-da80-4a39-a0cf-c03f0b7accd4.webp" alt="WhatsApp" style="width:100%;height:100%;display:block;"></a>
@@ -332,7 +376,7 @@ function normPhone(raw) {
 }
 
 class Component extends DCLogic {
-  state = { sel: { izi: '1200x900', soft: '1200x900', stone: '1200x900' }, name: '', phone: '', email: '', formModel: 'izi', formSize: '1200x900', formColor: 'белый', submitted: false, sending: false, error: '' };
+  state = { formOpen: false, sel: { izi: '1200x900', soft: '1200x900', stone: '1200x900' }, name: '', phone: '', email: '', formModel: 'izi', formSize: '1200x900', formColor: 'белый', submitted: false, sending: false, error: '' };
 
   fmt(n) { return n.toLocaleString('ru-RU'); }
 
@@ -401,7 +445,19 @@ class Component extends DCLogic {
     update();
   }
 
+  componentDidUpdate() {
+    // пока окно открыто — страница под ним не прокручивается; Esc закрывает
+    const open = !!this.state.formOpen;
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open && !this._esc) {
+      this._esc = (e) => { if (e.key === 'Escape') this.setState({ formOpen: false }); };
+      addEventListener('keydown', this._esc);
+      setTimeout(() => { const f = document.querySelector('.m-modal input'); if (f) f.focus(); }, 50);
+    } else if (!open && this._esc) { removeEventListener('keydown', this._esc); this._esc = null; }
+  }
+
   componentWillUnmount() {
+    if (this._esc) removeEventListener('keydown', this._esc);
     if (this._onScroll) removeEventListener('scroll', this._onScroll);
     if (this._anim) this._anim.disconnect();
     if (this._io) this._io.disconnect();
@@ -481,6 +537,10 @@ class Component extends DCLogic {
     const thanksLine = (firstName ? firstName + ', спасибо! ' : 'Спасибо! ') + 'Мы перезвоним вам в ближайшее время и поможем подобрать поддон.';
 
     return {
+      formOpen: s.formOpen,
+      onOpenForm: (e) => { e.preventDefault(); this.setState({ formOpen: true }); },
+      onCloseForm: () => this.setState({ formOpen: false }),
+      onStay: (e) => e.stopPropagation(),
       trayRows, swatches, trayHex: HEX[s.formColor],
       ...panelFor('izi'), ...panelFor('soft'), ...panelFor('stone'),
       soft900: rowsFor('soft', 900), soft800: rowsFor('soft', 800),
